@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício - Consulta de Itens</title>
+    <link rel="stylesheet" href="/front_end/css_front_end/controle.css">
+</head>
+<body>
+
+    <div class="container-tabela">
+        <div class="tabela-header">
+            <h2>Itens Cadastrados</h2>
+            <a href="#" class="btn-novo" id="btn-novo">+ Novo Item</a>
+        </div>
+        
+        <!-- O wrapper permite que tabelas largas ganhem scroll em telas de celular -->
+        <div class="tabela-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Código / Tag</th>
+                        <th>Descrição do Item</th>
+                        <th>Setor</th>
+                        <th>Condição</th>
+                        <th>Data de Entrada</th>
+                        <th>Ações</th>
+                        <th>Categoria</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="codigo" style="color: #abb2bf; font-weight: bold;">SN-987654</td>
+                        <td id="descricao_item">Roteador Cisco ISR 4331</td>
+                        <td id="setor">Infraestrutura / Redes</td>
+                        <td><span class="badge badge-novo">Novo</span></td>
+                        <td>15/04/2026</td>
+                        <td>
+                            <a href="#" class="acoes-link">Editar</a>
+                            <a href="#" class="acoes-link excluir">Excluir</a>
+                        </td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td style="color: #abb2bf; font-weight: bold;">SN-112233</td>
+                        <td>Câmera Intelbras IP VIP 1230</td>
+                        <td>Suporte Técnico</td>
+                        <td><span class="badge badge-usado">Usado</span></td>
+                        <td>22/04/2026</td>
+                        <td>
+                            <a href="#" class="acoes-link">Editar</a>
+                            <a href="#" class="acoes-link excluir">Excluir</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="color: #abb2bf; font-weight: bold;">SN-445566</td>
+                        <td>Telefone IP Grandstream GRP2601</td>
+                        <td>Tecnologia da Informação</td>
+                        <td><span class="badge badge-reparo">Necessita Reparo</span></td>
+                        <td>05/05/2026</td>
+                        <td>
+                            <a href="#" class="acoes-link">Editar</a>
+                            <a href="#" class="acoes-link excluir">Excluir</a>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <script src="/front_end/js_front_end/logica_tela_controle.js"></script>
+</body>
+</html>

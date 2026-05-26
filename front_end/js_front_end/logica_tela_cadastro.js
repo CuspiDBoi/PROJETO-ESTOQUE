@@ -1,11 +1,13 @@
 const formulario = document.querySelector('#form-produto'); //seleciona o formulario
+const botao = document.querySelector('.btn-submit');
 const cadastroDeProdutos = []
 
 formulario.addEventListener('submit', (e) => {
-    e.preventDefault();
+   e.preventDefault();
     
     capturaDados();
-    showitems();
+    monstraritems();
+    window.location.href = "tela_de_controle.html";
 });
 
 function capturaDados(){
@@ -32,9 +34,7 @@ function capturaDados(){
 }
 
 
-
-
-function showitems() {
+function monstraritems() {
     const saidaTeste = cadastroDeProdutos.map((produto, index) => 
         `<h1>Número: ${index + 1}</h1>
         <p><strong>Nome do produto: </strong>${produto.nome_Do_Produto}</p>
@@ -47,4 +47,6 @@ function showitems() {
         
     );
     document.querySelector("#saidaTeste").innerHTML = saidaTeste.join('');
+    
 } 
+

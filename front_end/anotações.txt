@@ -1,0 +1,5 @@
+- segmentação por pastas: OK
+- redirecionanamento de paginas: OK
+- Exibição dos itens cadastrados pela pagina cadastro de itens na pagina itens cadastrados
+- remover informações desnecessárias de ambas as paginas
+- adicionar informações necessarias em ambas as paginas
